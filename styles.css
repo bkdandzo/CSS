@@ -1,0 +1,82 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+}
+th,
+td {
+  border: 1px solid #cfcfcf;
+  padding: 10px;
+  text-align: left;
+}
+thead th {
+  background: #f4f4f4;
+}
+
+/* Each span should be inline-block */
+span {
+  display: inline-block;
+}
+
+/* Attribute selectors for row classes with linear-gradients */
+tr[class="read"] {
+  background-image: linear-gradient(90deg, #e8fff1, #ffffff);
+}
+tr[class="to-read"] {
+  background-image: linear-gradient(90deg, #fff7e6, #ffffff);
+}
+tr[class="in-progress"] {
+  background-image: linear-gradient(90deg, #e8f2ff, #ffffff);
+}
+
+/* Status spans inside each row type */
+tr[class="to-read"] span[class="status"] {
+  border: 1px solid #d49a00;
+  background-image: linear-gradient(180deg, #ffe9b3, #fff7e6);
+}
+tr[class="read"] span[class="status"] {
+  border: 1px solid #1f7a3a;
+  background-image: linear-gradient(180deg, #bff5d0, #e8fff1);
+}
+tr[class="in-progress"] span[class="status"] {
+  border: 1px solid #1e5aa8;
+  background-image: linear-gradient(180deg, #cfe2ff, #e8f2ff);
+}
+
+/* Status and rate sizing via attribute selectors */
+span[class="status"],
+span[class^="rate"] {
+  height: 22px;
+  width: 110px;
+  padding: 3px 8px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  line-height: 16px;
+  font-size: 12px;
+}
+
+/* The three empty spans inside rate */
+span[class^="rate"] > span {
+  border: 1px solid #999;
+  border-radius: 50%;
+  margin: 0 3px;
+  height: 10px;
+  width: 10px;
+  background-color: #ffffff;
+  vertical-align: middle;
+}
+
+/* ONE */
+span[class~="one"] span:first-child {
+  background-image: linear-gradient(to bottom, black, gray);
+}
+
+/* TWO */
+span[class~="two"] span:nth-child(-n + 2) {
+  background-image: linear-gradient(to bottom, black, gray);
+}
+
+/* THREE */
+span[class~="three"] span {
+  background-image: linear-gradient(to bottom, black, gray);
+}
