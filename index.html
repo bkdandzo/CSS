@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="styles.css" rel="stylesheet" />
+    <title>Technical Documentation Page</title>
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>HTML and CSS Basics</header>
+
+      <a class="nav-link" href="#Introduction">Introduction</a>
+      <a class="nav-link" href="#HTML_Structure">HTML Structure</a>
+      <a class="nav-link" href="#Links_and_Navigation">Links and Navigation</a>
+      <a class="nav-link" href="#CSS_Selectors">CSS Selectors</a>
+      <a class="nav-link" href="#Media_Queries">Media Queries</a>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Introduction">
+        <header>Introduction</header>
+        <p>This page teaches simple HTML and CSS ideas.</p>
+        <p>HTML is the bones of a webpage. CSS is the clothes.</p>
+        <p>You will see headings, paragraphs, lists, and code samples.</p>
+        <code>&lt;h1&gt;Hello&lt;/h1&gt;</code>
+        <ul>
+          <li>HTML builds the structure</li>
+          <li>CSS controls the look</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="HTML_Structure">
+        <header>HTML Structure</header>
+        <p>HTML uses tags to describe parts of a page.</p>
+        <p>Tags usually have an opening and closing form.</p>
+        <code>&lt;p&gt;This is a paragraph&lt;/p&gt;</code>
+        <ul>
+          <li>Headings go from h1 to h6</li>
+          <li>Paragraphs use p</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Links_and_Navigation">
+        <header>Links and Navigation</header>
+        <p>Links help users move to other pages or sections.</p>
+        <p>An anchor tag uses href to point somewhere.</p>
+        <code>&lt;a href="#Introduction"&gt;Go to Intro&lt;/a&gt;</code>
+        <ul>
+          <li>Use #id to jump on the same page</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="CSS_Selectors">
+        <header>CSS Selectors</header>
+        <p>CSS selectors choose what elements you want to style.</p>
+        <p>You can select by tag name, class, or id.</p>
+        <code>
+          /* id selector */ #main-doc { padding: 20px; } /* class selector */
+          .nav-link { color: black; }
+        </code>
+        <ul>
+          <li># means id</li>
+          <li>. means class</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Media_Queries">
+        <header>Media Queries</header>
+        <p>Media queries let your design change for different screen sizes.</p>
+        <p>This helps your page look good on phones and desktops.</p>
+        <code>
+          @media (max-width: 768px) { /* styles for smaller screens */ }
+        </code>
+        <ul>
+          <li>max-width means “this size and smaller”</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

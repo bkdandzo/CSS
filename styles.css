@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Layout: navbar on the left, always visible on big screens */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  border-right: 2px solid #ddd;
+  background: #fafafa;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+#navbar header {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.nav-link {
+  display: block;
+  padding: 8px 6px;
+  text-decoration: none;
+  color: #222;
+  border-radius: 6px;
+}
+
+.nav-link:hover {
+  background: #eee;
+}
+
+#main-doc {
+  margin-left: 260px;
+  padding: 24px;
+}
+
+.main-section header {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 30px;
+}
+
+code {
+  display: block;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+
+/* Media query requirement: 768px and below */
+@media (max-width: 768px) {
+  #navbar {
+    position: static;
+    width: 100%;
+    height: auto;
+    border-right: none;
+    border-bottom: 2px solid #ddd;
+  }
+
+  #main-doc {
+    margin-left: 0;
+  }
+}
