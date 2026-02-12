@@ -1,0 +1,95 @@
+:root {
+  --color0: #f0f0f0; /* 0 people - very light / empty */
+  --color1: #ffe5cc; /* 1 person */
+  --color2: #ffcc99;
+  --color3: #ffb366;
+  --color4: #ff9933;
+  --color5: #ff8000; /* 5 people - most intense */
+
+  --solid-border: 2px solid #666;
+  --dashed-border: 2px dashed #999;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 2rem auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+th,
+td {
+  width: 100px;
+  height: 60px;
+  text-align: center;
+  vertical-align: middle;
+  border: 1px solid #ccc;
+}
+
+th {
+  background: #444;
+  color: white;
+  font-weight: bold;
+}
+
+.time {
+  background: #555;
+  color: white;
+  font-weight: normal;
+}
+
+/* Availability colors */
+.available-0 {
+  background-color: var(--color0);
+}
+.available-1 {
+  background-color: var(--color1);
+}
+.available-2 {
+  background-color: var(--color2);
+}
+.available-3 {
+  background-color: var(--color3);
+}
+.available-4 {
+  background-color: var(--color4);
+}
+.available-5 {
+  background-color: var(--color5);
+}
+
+/* Alternating bottom borders */
+.sharp td {
+  border-bottom: var(--solid-border);
+}
+
+.half td {
+  border-bottom: var(--dashed-border);
+}
+
+/* Legend */
+#legend {
+  margin: 2rem auto;
+  text-align: center;
+  max-width: 600px;
+}
+
+#legend span {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#legend-gradient {
+  height: 40px;
+  width: 100%;
+  background-image: linear-gradient(
+    to right,
+    var(--color0) 0% 17%,
+    var(--color1) 17% 33%,
+    var(--color2) 33% 50%,
+    var(--color3) 50% 67%,
+    var(--color4) 67% 83%,
+    var(--color5) 83% 100%
+  );
+}
