@@ -1,0 +1,63 @@
+/* Center everything on the page */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #050812;
+}
+
+/* Space container */
+.space {
+  width: 200px;
+  height: 200px;
+  position: relative;
+}
+
+/* Earth in the middle */
+.earth {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #2dd4bf;
+  border-radius: 50%;
+}
+
+/* Orbit ring container */
+.orbit {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+
+  animation: orbit 5s linear infinite;
+}
+
+/* Moon on the orbit */
+.moon {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #fbbf24;
+  border-radius: 50%;
+}
+
+/* Orbit animation */
+@keyframes orbit {
+  0% {
+    transform: rotate(0deg) translate(-50%, -50%);
+  }
+  100% {
+    transform: translate(-50%, -50%);
+    transform: rotate(360deg) translate(-50%, -50%);
+  }
+}
